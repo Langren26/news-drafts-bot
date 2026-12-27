@@ -8,5 +8,15 @@
     "confidence": "medium",
     "status": "pending",
     "created_at": 1798392090
+  },
+  {
+    "id": "c681f9d07f",
+    "text": "Clarín reports a widening split in the Americas: a Washington-led bloc pushes militarization and sanctions against groups labeled \"narcoterrorists,\" while other states favor judicial investigation and hitting illicit finances. The pattern suggests drug policy is again b",
+    "sources": [
+      "https://www.clarin.com/opinion/narcoterrorismo-delito-complejo-grieta-divide-america_0_v1Mr06f5M5.html"
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "created_at": 1798399719
   }
 ]
