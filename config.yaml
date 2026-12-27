@@ -1,10 +1,11 @@
 sources:
-  # ============ WIRE / FACT ANCHORS ============
+  # ============ US & GLOBAL WIRE ANCHORS (FACT CHECK) ============
   - http://feeds.bbci.co.uk/news/world/rss.xml
   - https://rss.nytimes.com/services/xml/rss/nyt/World.xml
   - https://www.theguardian.com/world/rss
   - https://rss.dw.com/rdf/rss-en-top
   - https://www.france24.com/en/rss
+  - https://www.aljazeera.com/xml/rss/all.xml
 
   # ============ US POLITICS & POLICY ============
   - https://www.whitehouse.gov/feed/
@@ -13,7 +14,7 @@ sources:
   - https://theintercept.com/feed/?lang=en
   - https://jacobin.com/feed
 
-  # ============ US & GENERAL INDEPENDENT MEDIA ============
+  # ============ US INDEPENDENT MEDIA & JOURNALISTS ============
   - https://zeteo.com/feed
   - https://www.dropsitenews.com/feed
   - https://ryangrim.substack.com/feed
@@ -21,7 +22,6 @@ sources:
   - https://jeremyscahill.substack.com/feed
   - https://chrishedges.substack.com/feed
   - https://thegrayzone.substack.com/feed
-  - https://daniellarison.substack.com/feed
   - https://www.declassifieduk.org/feed/
   - https://thetricontinental.org/feed/
   - https://geopoliticaleconomy.com/feed/
@@ -31,7 +31,7 @@ sources:
   - https://www.alternet.org/feeds/all.rss.xml
   - https://truthout.org/feed/
 
-  # ============ LATIN AMERICA ============
+  # ============ LATIN AMERICA — NEWS ============
   - https://feeds.bbci.co.uk/news/world/latin_america/rss.xml
   - https://www.theguardian.com/world/americas/rss
   - https://www.infobae.com/feeds/rss/
@@ -49,75 +49,12 @@ sources:
   - https://www.mercopress.com/rss
   - https://ticotimes.net/feed/
 
-  # ============ AFRICA ============
-  - https://www.rfi.fr/en/africa/rss
-  - https://africanews.com/feed/
-  - https://mg.co.za/feed
-  - https://www.dailymaverick.co.za/feed
-  - https://africasacountry.com/feed
-  - https://www.theeastafrican.co.ke/service/rss/tea/1289142/feed.rss
-  - https://www.capitalfm.co.ke/news/feed/
-  - https://www.thereporterethiopia.com/feed/
-  - https://www.ethiopia-insight.com/feed/
-  - https://www.dabangasudan.org/en/feed
-  - https://actualite.cd/feed
-  - https://www.radiookapi.net/feed
-  - https://www.myjoyonline.com/feed/
-  - https://lequotidien.sn/feed/
-  - https://allafrica.com/tools/headlines/rdf/kenya/headlines.rdf
-
-  # ============ MIDDLE EAST ============
-  - https://www.aljazeera.com/xml/rss/all.xml
-  - https://www.middleeasteye.net/rss
-  - https://www.jpost.com/rss/rssfeedsheadlines.aspx
-  - https://www.haaretz.com/srv/htz---rss---english
-  - https://en.irna.ir/rss
-  - https://en.mehrnews.com/rss
-  - https://www.thenationalnews.com/rss
-  - https://gulfnews.com/rss
-  - https://www.arabnews.com/rss.xml
-
-  # ============ ASIA ============
-  - https://thewire.in/rss
-  - https://scroll.in/feed
-  - https://theprint.in/feed/
-  - https://www.thehindu.com/feeder/default.rss
-  - https://timesofindia.indiatimes.com/rssfeedstopstories.cms
-  - https://www.scmp.com/rss/3/feed
-  - https://www.bangkokpost.com/rss/data/topstories.xml
-  - https://e.vnexpress.net/rss/news.rss
-  - https://www.rappler.com/feed/
-  - https://www.chinadaily.com.cn/rss/china_rss.xml
-  - https://asia.nikkei.com/rss/feed/nar
-  - https://www.japantimes.co.jp/feed/
-  - https://www.khmertimeskh.com/feed/
-
-  # ============ EUROPE ============
-  - https://www.europenowjournal.org/feed/
-  - https://www.euractiv.com/feed/
-  - https://www.politico.eu/feed/
-  - https://www.spiegel.de/international/index.rss
-  - https://www.lemonde.fr/en/rss/une.xml
-  - https://www.liberation.fr/rss/
-  - https://www.mediapart.fr/feed
-  - https://www.elperiodico.com/es/rss/
-  - https://www.publico.es/rss/
-  - https://www.thecanary.co/feed/
-
-  # ============ GLOBAL SOUTH — CROSS-CUTTING ============
+  # ============ LATIN AMERICA — INDEPENDENT & ANALYSIS ============
   - https://www.ipsnews.net/feed/
   - https://news.mongabay.com/feed/
-  - https://restofworld.org/feed/latest/
   - https://globalvoices.org/feed/
 
-  # ============ GOVERNMENT / MULTILATERAL ============
-  - https://news.un.org/feed/subscribe/en/news/all/rss.xml
-  - https://www.who.int/feeds/entity/csr/don/en/rss.xml
-  - https://european-union.europa.eu/node/309/rss_en
-  - https://www.imf.org/en/News/RSS?language=eng
-  - https://www.worldbank.org/en/news/all?format=rss
-
-  # ============ HUMAN RIGHTS / INVESTIGATIVE ============
+  # ============ US & LATIN AMERICA — INVESTIGATIVE & HUMAN RIGHTS ============
   - https://www.hrw.org/rss/news
   - https://www.amnesty.org/en/feed/
   - https://www.bellingcat.com/feed/
