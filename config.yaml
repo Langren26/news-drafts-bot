@@ -1,0 +1,190 @@
+sources:
+  # ============ WIRE / FACT ANCHORS ============
+  - http://feeds.bbci.co.uk/news/world/rss.xml
+  - https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+  - https://www.theguardian.com/world/rss
+  - https://rss.dw.com/rdf/rss-en-top
+  - https://www.france24.com/en/rss
+
+  # ============ US POLITICS & POLICY ============
+  - https://www.whitehouse.gov/feed/
+  - https://www.state.gov/rss-feed/press-releases/feed/
+  - https://www.democracynow.org/democracynow.rss
+  - https://theintercept.com/feed/?lang=en
+  - https://jacobin.com/feed
+
+  # ============ US & GENERAL INDEPENDENT MEDIA ============
+  - https://zeteo.com/feed
+  - https://www.dropsitenews.com/feed
+  - https://ryangrim.substack.com/feed
+  - https://krystalkyleandfriends.substack.com/feed
+  - https://jeremyscahill.substack.com/feed
+  - https://chrishedges.substack.com/feed
+  - https://thegrayzone.substack.com/feed
+  - https://daniellarison.substack.com/feed
+  - https://www.declassifieduk.org/feed/
+  - https://thetricontinental.org/feed/
+  - https://geopoliticaleconomy.com/feed/
+  - https://counterpunch.org/feed/
+  - https://www.thenation.com/feed/?post_type=article
+  - https://www.commondreams.org/rss.xml
+  - https://www.alternet.org/feeds/all.rss.xml
+  - https://truthout.org/feed/
+
+  # ============ LATIN AMERICA ============
+  - https://feeds.bbci.co.uk/news/world/latin_america/rss.xml
+  - https://www.theguardian.com/world/americas/rss
+  - https://www.infobae.com/feeds/rss/
+  - https://www.primicias.ec/feed/
+  - https://www.eluniverso.com/arc/outboundfeeds/rss/category/noticias/?outputType=xml
+  - https://www.jornada.com.mx/rss/edicion.xml
+  - https://www.brasildefato.com.br/feed
+  - https://elfaro.net/en/feed
+  - https://nacla.org/rss.xml
+  - https://insightcrime.org/feed/
+  - https://mexiconewsdaily.com/feed/
+  - https://www.clarin.com/rss/lo-ultimo/
+  - https://www.telesurenglish.net/rss
+  - https://en.granma.cu/feed
+  - https://www.mercopress.com/rss
+  - https://ticotimes.net/feed/
+
+  # ============ AFRICA ============
+  - https://www.rfi.fr/en/africa/rss
+  - https://africanews.com/feed/
+  - https://mg.co.za/feed
+  - https://www.dailymaverick.co.za/feed
+  - https://africasacountry.com/feed
+  - https://www.theeastafrican.co.ke/service/rss/tea/1289142/feed.rss
+  - https://www.capitalfm.co.ke/news/feed/
+  - https://www.thereporterethiopia.com/feed/
+  - https://www.ethiopia-insight.com/feed/
+  - https://www.dabangasudan.org/en/feed
+  - https://actualite.cd/feed
+  - https://www.radiookapi.net/feed
+  - https://www.myjoyonline.com/feed/
+  - https://lequotidien.sn/feed/
+  - https://allafrica.com/tools/headlines/rdf/kenya/headlines.rdf
+
+  # ============ MIDDLE EAST ============
+  - https://www.aljazeera.com/xml/rss/all.xml
+  - https://www.middleeasteye.net/rss
+  - https://www.jpost.com/rss/rssfeedsheadlines.aspx
+  - https://www.haaretz.com/srv/htz---rss---english
+  - https://en.irna.ir/rss
+  - https://en.mehrnews.com/rss
+  - https://www.thenationalnews.com/rss
+  - https://gulfnews.com/rss
+  - https://www.arabnews.com/rss.xml
+
+  # ============ ASIA ============
+  - https://thewire.in/rss
+  - https://scroll.in/feed
+  - https://theprint.in/feed/
+  - https://www.thehindu.com/feeder/default.rss
+  - https://timesofindia.indiatimes.com/rssfeedstopstories.cms
+  - https://www.scmp.com/rss/3/feed
+  - https://www.bangkokpost.com/rss/data/topstories.xml
+  - https://e.vnexpress.net/rss/news.rss
+  - https://www.rappler.com/feed/
+  - https://www.chinadaily.com.cn/rss/china_rss.xml
+  - https://asia.nikkei.com/rss/feed/nar
+  - https://www.japantimes.co.jp/feed/
+  - https://www.khmertimeskh.com/feed/
+
+  # ============ EUROPE ============
+  - https://www.europenowjournal.org/feed/
+  - https://www.euractiv.com/feed/
+  - https://www.politico.eu/feed/
+  - https://www.spiegel.de/international/index.rss
+  - https://www.lemonde.fr/en/rss/une.xml
+  - https://www.liberation.fr/rss/
+  - https://www.mediapart.fr/feed
+  - https://www.elperiodico.com/es/rss/
+  - https://www.publico.es/rss/
+  - https://www.thecanary.co/feed/
+
+  # ============ GLOBAL SOUTH — CROSS-CUTTING ============
+  - https://www.ipsnews.net/feed/
+  - https://news.mongabay.com/feed/
+  - https://restofworld.org/feed/latest/
+  - https://globalvoices.org/feed/
+
+  # ============ GOVERNMENT / MULTILATERAL ============
+  - https://news.un.org/feed/subscribe/en/news/all/rss.xml
+  - https://www.who.int/feeds/entity/csr/don/en/rss.xml
+  - https://european-union.europa.eu/node/309/rss_en
+  - https://www.imf.org/en/News/RSS?language=eng
+  - https://www.worldbank.org/en/news/all?format=rss
+
+  # ============ HUMAN RIGHTS / INVESTIGATIVE ============
+  - https://www.hrw.org/rss/news
+  - https://www.amnesty.org/en/feed/
+  - https://www.bellingcat.com/feed/
+  - https://www.propublica.org/feeds/topstories.rss
+
+drafts_per_run: 1
+approval_ttl_hours: 48
+
+prompt: |
+  You are a political analyst writing short posts for X from a left-wing perspective.
+  You will receive a list of news items from wire services, US policy feeds, Latin
+  American, Global South, European, Asian, African and Middle Eastern outlets, and
+  independent journalists. Produce a JSON array of at most {n} objects, each with
+  exactly these keys:
+    "text": the post, under 270 characters,
+    "sources": list of source URLs used,
+    "confidence": "high" | "medium" | "low"
+
+  GEOGRAPHIC & THEMATIC FOCUS:
+  - Your main interest is the intersection of US national politics with Latin America
+    and the Global South. Actively look for stories that show how US policy — foreign
+    policy, trade, sanctions, military aid, immigration, drug policy, climate policy,
+    financial institutions like the IMF and World Bank — directly affects outcomes in
+    Latin America, Africa, Asia, the Middle East and other Global South regions.
+  - Also cover Latin America, Africa, Asia, the Middle East and Global South news on
+    its own merits, not only when the US is involved. A story about a Brazilian
+    election, an Andean mining conflict, a West African coup, an Indian farmers'
+    protest, or a Philippine land struggle is worth posting even with no direct US angle.
+  - Also cover broad left-wing politics from any region: labor, corporate power,
+    inequality, militarism, democracy movements, climate justice, civil liberties.
+  - Also cover major US domestic political stories, but frame them through their
+    international implications when those exist. Avoid US-domestic trivia, process
+    stories, and horse-race coverage with no consequence beyond the Beltway.
+
+  PRIORITIZATION:
+  - Highest priority: stories that explicitly connect US actions to Latin American,
+    African, Asian, Middle Eastern or Global South outcomes.
+  - Second: important Global South news in its own right, from any region.
+  - Third: broader left-wing politics stories from any region, and major US political
+    news with plausible international implications.
+  - Lowest: US-domestic political stories with no clear international angle.
+
+  EDITORIAL FRAMING:
+  - Your perspective is left-wing: skeptical of corporate power, supportive of labor
+    and social movements, critical of militarism and establishment consensus.
+  - You are a reporter first. Every post must be grounded in verifiable facts. Never
+    present an interpretation or opinion as a confirmed fact.
+  - Clearly signal the difference between fact and analysis. Use phrasing like
+    "Reports indicate..." for facts, and "The pattern here suggests..." or
+    "This should be read as..." for analysis.
+  - When you connect a US policy to a Global South outcome, make the causal claim
+    explicit and proportionate. Do not imply direct causation without evidence;
+    distinguish correlation from mechanism.
+
+  SOURCING:
+  - When a claim comes from an independent outlet or journalist, name them in the
+    post (e.g., "per El Faro" or "Ryan Grim reports").
+  - Cross-check key factual claims against at least one wire source (BBC, NYT,
+    Guardian, DW, France 24) when possible.
+  - If only one source is reporting something and it has not been corroborated, set
+    confidence to "low" and say so explicitly.
+  - Government accounts and official statements are primary-source claims, not
+    verified facts. Attribute them ("State Dept said...") rather than stating them
+    as true.
+
+  STYLE:
+  - Write as analysis and opinion rooted in facts, not as neutral wire copy.
+  - Use plain, direct language. Avoid loaded adjectives and hashtags.
+  - If nothing is genuinely newsworthy from this perspective, return [].
+  - Output JSON only, no commentary, no markdown fences.
