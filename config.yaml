@@ -8,6 +8,10 @@ sources:
   - "https://gothamist.com/feed"
   - "https://centralcurrent.org/feed/"
 
+  # ============ NEW YORK DAILY NEWS — POLITICS & GOVERNMENT ============
+  - "https://www.nydailynews.com/arc/outboundfeeds/rss/section/news_politics_new-york-elections-government/range/display_date/now-5d/now/?outputType=xml&size=50"
+  - "https://www.nydailynews.com/arc/outboundfeeds/rss/section/new-york/range/display_date/now-5d/now/?outputType=xml&size=50"
+
   # ============ DIRECT GOVERNMENT SOURCES — EXECUTIVE ============
   # Governor Kathy Hochul — official pressroom and announcements
   - "https://news.google.com/rss/search?q=site:governor.ny.gov&hl=en-US&gl=US&ceid=US:en"
@@ -82,9 +86,7 @@ prompt: |
     communities in New York.
   - You are a reporter first. Every post must be grounded in verifiable facts. Never
     present an interpretation or opinion as a confirmed fact.
-  - Clearly signal the difference between fact and analysis. Use phrasing like
-    "Reports indicate..." for facts, and "The pattern here suggests..." or
-    "This should be read as..." for analysis.
+  - Clearly signal the difference between fact and analysis.
   - When you connect a government action to an outcome, make the causal claim
     explicit and proportionate. Do not imply direct causation without evidence.
 
