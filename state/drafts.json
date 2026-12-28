@@ -18,5 +18,18 @@
     "confidence": "medium",
     "status": "pending",
     "created_at": 1798399719
+  },
+  {
+    "id": "1a8c7dd588",
+    "text": "US strikes on Havana hit a military facility and naval shipyard, per France 24 and El Universo. Díaz-Canel calls it \"unjustified\" and says Cuba will respond to further attacks; China and other governments condemned it. The pattern suggests Washington is escalating press",
+    "sources": [
+      "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
+      "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "https://eluniverso.com/noticias/internacional/ee-uu-bombardea-instalaciones-militares-y-un-astillero-naval-en-la-habana-nota/",
+      "https://www.brasildefato.com.br/2026/12/28/china-condena-ataque-a-cuba-e-diz-que-eua-voltam-a-usar-a-forca-contra-um-pais-soberano/"
+    ],
+    "confidence": "high",
+    "status": "pending",
+    "created_at": 1798466035
   }
 ]
