@@ -1,72 +1,43 @@
 sources:
   # ============ NEW YORK STATE & CITY — NEWS & ANALYSIS ============
-  - https://www.cityandstateny.com/rss/all/
-  - https://citylimits.org/tag/new-york-state-legislature/feed/
-  - https://www.thecity.nyc/rss/index.xml
-  - https://nysfocus.com/feed
-  - https://legislativegazette.com/feed/
-  - https://gothamist.com/feed
-  - https://centralcurrent.org/feed/
+  - "https://www.cityandstateny.com/rss/all/"
+  - "https://citylimits.org/tag/new-york-state-legislature/feed/"
+  - "https://www.thecity.nyc/rss/index.xml"
+  - "https://nysfocus.com/feed"
+  - "https://legislativegazette.com/feed/"
+  - "https://gothamist.com/feed"
+  - "https://centralcurrent.org/feed/"
 
   # ============ DIRECT GOVERNMENT SOURCES — EXECUTIVE ============
-  # Governor Kathy Hochul — Pressroom (official news from the Office of the Governor)
-  # governor.ny.gov/pressroom is an HTML page; RSSHub's generic route converts it to RSS.
-  - https://rsshub.app/gov/ny/governor/news
+  # Governor Kathy Hochul — official pressroom and announcements
+  - "https://news.google.com/rss/search?q=site:governor.ny.gov&hl=en-US&gl=US&ceid=US:en"
 
-  # NYC Mayor's Office — official news, executive orders, press releases
-  # RSSHub route: /nyc/mayors-office-news/:types?/:categories?
-  # All news:
-  - https://rsshub.app/nyc/mayors-office-news
-  # Executive Orders only:
-  - https://rsshub.app/nyc/mayors-office-news/executive-orders
-  # Press Releases only:
-  - https://rsshub.app/nyc/mayors-office-news/press-releases
+  # NYC Mayor's Office — general news and press releases
+  - "https://news.google.com/rss/search?q=site:nyc.gov/mayors-office/news&hl=en-US&gl=US&ceid=US:en"
+  # NYC Mayor's Office — executive orders
+  - "https://news.google.com/rss/search?q=site:nyc.gov/mayors-office/news+executive+order&hl=en-US&gl=US&ceid=US:en"
 
-  # NY State Comptroller (Thomas DiNapoli) — press releases, audits, fiscal reports
-  # osc.ny.gov press releases can be subscribed via GovDelivery as RSS.
-  # Main bulletin feed (comment out if Verify flags it):
-  - https://content.govdelivery.com/accounts/NYOSC/bulletins.xml
+  # NY State Comptroller — press releases, audits, fiscal reports
+  - "https://news.google.com/rss/search?q=site:osc.ny.gov&hl=en-US&gl=US&ceid=US:en"
 
-  # NYC Comptroller (Mark Levine) — press releases & statements
-  # comptroller.nyc.gov/newsroom is an HTML page; RSSHub generic route:
-  - https://rsshub.app/gov/nyc/comptroller/news
+  # NYC Comptroller — newsroom statements and reports
+  - "https://news.google.com/rss/search?q=site:comptroller.nyc.gov/newsroom&hl=en-US&gl=US&ceid=US:en"
 
-  # NYC Public Advocate (Jumaane Williams) — statements & reports
-  # advocate.nyc.gov is an HTML page; RSSHub generic route:
-  - https://rsshub.app/gov/nyc/public-advocate/news
+  # NYC Public Advocate — statements, reports, investigations
+  - "https://news.google.com/rss/search?q=site:advocate.nyc.gov&hl=en-US&gl=US&ceid=US:en"
 
   # ============ DIRECT GOVERNMENT SOURCES — LEGISLATIVE ============
-  # NY State Senate OpenLegislation — latest bill actions (direct RSS)
-  # Official direct feed: http://open.nysenate.gov/openleg/feed
-  # FeedBurner mirror (backup):
-  - http://feeds.feedburner.com/nysenateopenleg
+  # NY State Senate — legislation and bill actions
+  - "https://news.google.com/rss/search?q=site:nysenate.gov+legislation+bill&hl=en-US&gl=US&ceid=US:en"
 
-  # NY State Assembly — no native RSS (nyassembly.gov is plain HTML)
-  # Use legislation.support to track specific bills (create your own profile and replace URL)
-  # Example placeholder: https://legislation.support/your-profile/changes.xml
-  # If you have not created a profile yet, keep this line for now and remove it after Verify:
-  - https://legislation.support/jehiah-nyc/changes.xml
+  # NYC Council — legislative actions and hearings
+  - "https://news.google.com/rss/search?q=site:council.nyc.gov&hl=en-US&gl=US&ceid=US:en"
 
-  # NYC Council — Legistar is the main legislative portal, no native RSS
-  # legislation.support can import from legistar.council.nyc.gov and generate RSS
-  # Replace with your own profile URL when available:
-  - https://legislation.support/jehiah-nyc/changes.xml
-
-  # ============ DIRECT GOVERNMENT SOURCES — OFFICIAL SOCIAL CHANNELS ============
-  # Official accounts government agencies use to announce actions first, via RSSHub.
-  # Governor Kathy Hochul — official account (policy statements, signings, executive actions)
-  - https://rsshub.app/twitter/user/GovKathyHochul
-  # Governor Hochul Press Office — press-style announcements
-  - https://rsshub.app/twitter/user/NYGovPress
-  # NYC Mayor — official account (executive orders, city actions, emergency notices)
-  - https://rsshub.app/twitter/user/NYCMayor
-  # NYC Comptroller — official account (fiscal oversight, audits, statements)
-  - https://rsshub.app/twitter/user/NYCComptroller
-  # NYC Public Advocate — official account (statements, investigations, advocacy)
-  - https://rsshub.app/twitter/user/JumaaneWilliams
+  # Legislative bill change tracker (was working in your previous Verify run)
+  - "https://legislation.support/jehiah-nyc/changes.xml"
 
   # ============ THINK TANKS & LEGISLATIVE TRACKERS ============
-  - https://www.empirecenter.org/feed/
+  - "https://www.empirecenter.org/feed/"
 
 drafts_per_run: 1
 approval_ttl_hours: 48
