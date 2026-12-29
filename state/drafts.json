@@ -31,5 +31,15 @@
     "confidence": "high",
     "status": "pending",
     "created_at": 1798466035
+  },
+  {
+    "id": "b410c037a9",
+    "text": "New NY Senate leadership under Majority Leader Shelley Mayer: Finance now has co-chairs, Liz Krueger and Gustavo Rivera (per City & State). Worth watching — splitting the budget-writing gavel changes who sets spending priorities as the state faces a fiscal squeeze.",
+    "sources": [
+      "https://www.cityandstateny.com/politics/2026/12/new-state-senate-committee-chairs-are-here/418011/"
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "created_at": 1798533762
   }
 ]
