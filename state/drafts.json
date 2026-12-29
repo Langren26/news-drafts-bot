@@ -41,5 +41,16 @@
     "confidence": "medium",
     "status": "pending",
     "created_at": 1798533762
+  },
+  {
+    "id": "e2a8b29067",
+    "text": "Hochul's office is promoting holiday-season patrols and storm warnings, but neither release addresses the state's housing or transit needs. The Governor's pressroom says state and local law enforcement patrols are increasing — a routine seasonal announcement, not a poli",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUZiZFZFajRrdGhjUXZ0TjZVdjRrVWl5Ry1NbE9vaXloSnlmMURtVVVzb1JlS00zQmFzZkE4MUVNbmNCVndKVERxVWtYRVd2aTVlTkUyZm5OTGlpajJPLWpNV09BNjJJNDBHZTZVY3ZBajA4bGhwazhmZUhKcFB1enBxaUg1NUUxNmVzNFo2RVhTSnNvZFN0enMxWkhUSmh3R0JNYlEyZkJtVUZDWUY2WElOVnN6b3dNZ3pZOVVuMXQ?oc=5",
+      "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGZYYUpIdFJJWHBnUk8tMG1zdUFZOXVZM3pqTzZBaHJNMkhmZnRfQWhBeWhsSl9DTDdtMkl2SV9RWHdTcXg3c2NOeEVMVmotTjYyV19TaFBjU2VJN2FzMHpoLVpEc0RXNWRBMUVEMUFOQWNqUjlWOHpuLU14LVhmRTc2Nl84UUZ2LXU5MXNRal9WT3J2eVNpYWRsODBrV0t6UHV6UVU0cW45WUJWaWF4MXlIVG45S0xRYjVXYm1PcF9kUW9X?oc=5"
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "created_at": 1798537257
   }
 ]
