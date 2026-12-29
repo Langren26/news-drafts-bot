@@ -72,5 +72,15 @@
     "confidence": "low",
     "status": "pending",
     "created_at": 1798544179
+  },
+  {
+    "id": "0a8fb3f0d5",
+    "text": "NYC's Emergency Executive Order 1.69 dropped Dec. 16 — the 69th extension in a series that has run for years. The Mayor's office publishes these with little explanation of what emergency powers remain active. Worth watching what authority is being renewed, and for how l",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVHN4QkZ0MXBDaGRDUWxsU21aZjZtdDBZTTVmWm1wN2FmYVhYcWZIbk5KQURLOHdzSWxXaUhFY2xzMEVlN3dEdTZ3aEV3THRiRC1hbmlkZndCdzl0Y3VDQnpqRFM0YnBUUEdscnNzcUdiU0NKTVZqQVhObFhudVlCNUl2aFYwY2pw?oc=5"
+    ],
+    "confidence": "low",
+    "status": "pending",
+    "created_at": 1798547915
   }
 ]
