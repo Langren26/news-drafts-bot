@@ -102,5 +102,15 @@
     "confidence": "low",
     "status": "pending",
     "created_at": 1798555068
+  },
+  {
+    "id": "c1e375a385",
+    "text": "Gov. Hochul granted clemency to 15 people, per her office. The announcement gives no detail on who they are or why they were chosen — worth watching whether the list includes people serving long sentences under the state's harsh drug and sentencing laws. No independent ",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVkRHT2o4cFZ2cFdhQnoyZ0FDMkw0NWd0S1pDLWh0c3Q3SkZSdC12ZlJCcUx3WHpFNVk1VmhLbWdYVWFkMXhLS1IzV1NFQUh2WjJ5bk1OV3FBX05xTW9BWURNSjNaZjFnaVpvSWVyWkw0SGt3aktjVFlLYXg0UVlYdzFvb2xXZGRwWlViaA?oc=5"
+    ],
+    "confidence": "low",
+    "status": "pending",
+    "created_at": 1798558652
   }
 ]
