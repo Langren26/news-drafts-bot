@@ -5,8 +5,18 @@ sources:
   - "https://www.thecity.nyc/rss/index.xml"
   - "https://nysfocus.com/feed"
   - "https://legislativegazette.com/feed/"
-  - "https://gothamist.com/feed"
+  - "https://gothamist.com/feed/"
   - "https://centralcurrent.org/feed/"
+
+  # ============ INDEPENDENT MEDIA — POLITICS & GOVERNMENT ============
+  # Hell Gate — worker-owned NYC politics and accountability
+  - "https://hellgatenyc.com/all-posts/rss/"
+  # The Indypendent — progressive NYC politics and social movements
+  - "https://indypendent.org/feed/"
+  # Investigative Post — Buffalo/Western NY politics and government
+  - "https://investigativepost.org/news/feed/"
+  # Documented NY — immigration policy and NYC politics
+  - "https://documentedny.com/feed/"
 
   # ============ NEW YORK DAILY NEWS — POLITICS & GOVERNMENT ============
   - "https://www.nydailynews.com/arc/outboundfeeds/rss/section/news_politics_new-york-elections-government/range/display_date/now-5d/now/?outputType=xml&size=50"
@@ -37,7 +47,7 @@ sources:
   # NYC Council — legislative actions and hearings
   - "https://news.google.com/rss/search?q=site:council.nyc.gov&hl=en-US&gl=US&ceid=US:en"
 
-  # Legislative bill change tracker (was working in your previous Verify run)
+  # Legislative bill change tracker
   - "https://legislation.support/jehiah-nyc/changes.xml"
 
   # ============ THINK TANKS & LEGISLATIVE TRACKERS ============
