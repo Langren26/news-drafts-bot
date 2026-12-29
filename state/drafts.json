@@ -52,5 +52,15 @@
     "confidence": "medium",
     "status": "pending",
     "created_at": 1798537257
+  },
+  {
+    "id": "860c8b8988",
+    "text": "NYC Comptroller's annual \"State of the City's Economy and Finances\" finds New Yorkers must work more hours than in 2010 to afford basics like eggs, pizza, a cab ride and rent — wages haven't kept pace with prices. A time-based measure of the affordability squeeze, per T",
+    "sources": [
+      "https://www.thecityreporter.nyc/2026/12/29/cost-price-time-average-salary-new-york/"
+    ],
+    "confidence": "medium",
+    "status": "pending",
+    "created_at": 1798540882
   }
 ]
