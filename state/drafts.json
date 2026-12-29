@@ -62,5 +62,15 @@
     "confidence": "medium",
     "status": "pending",
     "created_at": 1798540882
+  },
+  {
+    "id": "2898be33a9",
+    "text": "State Sen. Kristen Gonzalez has introduced an omnibus bill on data centers, per the NY Senate — targeting their energy, sustainability, economic and community impacts. A rare legislative push to put guardrails on a booming industry; details of the bill's provisions aren",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1hXYkgxV1JaamNmWDVEN2J4cjJwaFB0Uzc4YmFEQURPNDhmMzdnWlpBU09FTmlHcmlELVJkQktsU0JfeE5WUFdvR3djYzB2QnV6X3Q1eHB5Wnd3dU13SFdyRTQ2RG16SXpkNGNLOVRsUkpBTEFOcHpDLW90Y3F3SlZuRWkxY014WkZYRll0eUVqTVpUVEhLX1Y3ZVRFcUNKa0FGU0NxN3ZUYnlNS0NRbkVlZWpCWjdISnNLMA?oc=5"
+    ],
+    "confidence": "low",
+    "status": "pending",
+    "created_at": 1798544179
   }
 ]
