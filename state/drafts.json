@@ -92,5 +92,15 @@
     "confidence": "low",
     "status": "pending",
     "created_at": 1798552224
+  },
+  {
+    "id": "234ca48acb",
+    "text": "Documented marks 8 years covering immigrant New Yorkers, and co-founder Mazin Sidahmed is now executive director of the Mayor's Office of Ethnic and Community Media — a notable move of an immigrant-press journalist into city government. Per Documented.",
+    "sources": [
+      "https://documentedny.com/2026/12/29/eight-years-of-news-that-speaks-your-language/"
+    ],
+    "confidence": "low",
+    "status": "pending",
+    "created_at": 1798555068
   }
 ]
